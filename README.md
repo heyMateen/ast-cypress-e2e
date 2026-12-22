@@ -11,19 +11,6 @@ practice site **https://www.saucedemo.com** (a simple login + shopping app).
 
 ---
 
-## Setup
-
-You need [Node.js](https://nodejs.org/) installed. Then, from this folder
-(`cypress-e2e/`):
-
-```bash
-npm install
-```
-
-This downloads Cypress and its browser into a local cache.
-
----
-
 ## Running the tests
 
 ```bash
