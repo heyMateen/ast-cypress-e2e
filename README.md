@@ -1,5 +1,7 @@
 # Cypress E2E Tests — SauceDemo (Part B)
 
+**Repository:** https://github.com/heyMateen/ast-cypress-e2e
+
 End-to-end UI tests written with [Cypress](https://www.cypress.io/) against the
 practice site **https://www.saucedemo.com** (a simple login + shopping app).
 
